@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | IP Address Tracker</title>
+
+  </head>
+  <style>
+    body {
+      padding: 0;
+      margin: 0%;
+      background-color: whitesmoke;
+      font-weight: 600;
+      font-family: sans-serif;
+    }
+    span {
+      font-weight: 500;
+      color: gray;
+    }
+    img {
+      width: 100%;
+    }
+    h1 {
+      color: white;
+    }
+    .divka {
+      display: flex;
+      text-align: center;
+      flex-direction: column;
+      position: absolute;
+      margin-top: -250px;
+      gap: 30px;
+      justify-content: center;
+      align-items: center;
+    }
+    input {
+      padding: 10px 20px;
+      border: none;
+
+      width: 400px;
+    }
+    input:focus {
+      outline: none;
+    }
+
+    button {
+      background-color: black;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 0px 10px 10px 0px;
+      margin-left: -10px;
+    }
+    p {
+      font-size: 22px;
+    }
+
+    .h1-and {
+      padding-left: 300px;
+    }
+    .disp {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      border-right: 1px solid rgba(128, 128, 128, 0.422);
+      padding-right: 90px;
+      padding-left: 10px;
+    }
+  </style>
+  <body>
+    <img
+      style="position: relative"
+      src="images/pattern-bg-desktop.png"
+      alt=""
+    />
+    <div class="divka">
+      <div class="h1-and">
+        <h1>IP Address Tracker</h1>
+        <div class="inputs">
+          <input
+            style="border-radius: 10px 0px 0px 10px"
+            type="text"
+            class="input"
+            placeholder="Search for any IP address or domain "
+          />
+          <button class="button">></button>
+        </div>
+      </div>
+      <div
+        style="
+          width: 900px;
+          height: 100px;
+          background-color: white;
+          display: flex;
+          margin-left: 270px;
+          justify-content: space-between;
+          padding: 30px;
+          border-radius: 20px;
+        "
+        class="displays"
+      >
+        <div class="disp">
+          <span>IP Address</span>
+          <p class="ip"></p>
+        </div>
+        <div class="disp">
+          <span> Location</span>
+          <p class="loc"></p>
+        </div>
+        <div class="disp">
+          <span> Timezone</span>
+          <p class="time"></p>
+        </div>
+        <div class="disp">
+          <span> UTC</span>
+          <p class="utc"></p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const u = "./data.json";
+      const ip = document.querySelector(".ip");
+      const loc = document.querySelector(".loc");
+      const utc = document.querySelector(".utc");
+      const time = document.querySelector(".time");
+      const input = document.querySelector("input");
+      const btn = document.querySelector(".button");
+
+      async function a() {
+        const promise = await fetch(u);
+        const data = await promise.json();
+
+        console.log(data);
+
+        btn.addEventListener("click", function () {
+          ip.textContent = data[input.value].ip;
+          loc.textContent = data[input.value].location;
+          utc.textContent = data[input.value].isp;
+          time.textContent = data[input.value].timezone;
+        });
+      }
+
+      a();
+    </script>
+  </body>
+</html>

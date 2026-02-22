@@ -1,0 +1,92 @@
+{
+  "Brooklyn": {
+    "ip": "192.212.174.101",
+    "location": "Brooklyn, NY 10001",
+    "timezone": "UTC -05:00",
+    "isp": "SpaceX Starlink"
+  },
+  "London": {
+    "ip": "51.140.0.1",
+    "location": "London, UK",
+    "timezone": "UTC +00:00",
+    "isp": "BT Group"
+  },
+  "Tokyo": {
+    "ip": "103.21.244.0",
+    "location": "Tokyo, JP",
+    "timezone": "UTC +09:00",
+    "isp": "NTT Communications"
+  },
+  "New York": {
+    "ip": "172.16.254.1",
+    "location": "New York, NY 10007",
+    "timezone": "UTC -05:00",
+    "isp": "Verizon"
+  },
+  "Los Angeles": {
+    "ip": "192.0.2.1",
+    "location": "Los Angeles, CA 90001",
+    "timezone": "UTC -08:00",
+    "isp": "AT&T"
+  },
+  "Paris": {
+    "ip": "88.160.1.1",
+    "location": "Paris, FR 75000",
+    "timezone": "UTC +01:00",
+    "isp": "Orange"
+  },
+  "Berlin": {
+    "ip": "91.198.174.192",
+    "location": "Berlin, DE 10115",
+    "timezone": "UTC +01:00",
+    "isp": "Deutsche Telekom"
+  },
+  "Moscow": {
+    "ip": "5.255.255.5",
+    "location": "Moscow, RU 101000",
+    "timezone": "UTC +03:00",
+    "isp": "Rostelecom"
+  },
+  "Dubai": {
+    "ip": "94.200.1.1",
+    "location": "Dubai, AE",
+    "timezone": "UTC +04:00",
+    "isp": "Etisalat"
+  },
+  "Beijing": {
+    "ip": "36.110.0.1",
+    "location": "Beijing, CN",
+    "timezone": "UTC +08:00",
+    "isp": "China Telecom"
+  },
+  "Seoul": {
+    "ip": "1.201.0.1",
+    "location": "Seoul, KR",
+    "timezone": "UTC +09:00",
+    "isp": "KT Corporation"
+  },
+  "Istanbul": {
+    "ip": "95.0.0.1",
+    "location": "Istanbul, TR",
+    "timezone": "UTC +03:00",
+    "isp": "Turk Telekom"
+  },
+  "Almaty": {
+    "ip": "185.98.6.1",
+    "location": "Almaty, KZ",
+    "timezone": "UTC +06:00",
+    "isp": "Kazakhtelecom"
+  },
+  "Astana": {
+    "ip": "178.88.0.1",
+    "location": "Astana, KZ",
+    "timezone": "UTC +06:00",
+    "isp": "Kazakhtelecom"
+  },
+  "Tashkent": {
+    "ip": "213.230.80.1",
+    "location": "Tashkent, UZ",
+    "timezone": "UTC +05:00",
+    "isp": "Uztelecom"
+  }
+}
